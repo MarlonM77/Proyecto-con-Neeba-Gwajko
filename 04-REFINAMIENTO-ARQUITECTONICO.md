@@ -386,7 +386,7 @@ apps/mobile/
 | **FillBlank** | Completar oración | Escritura en teclado |
 | **MatchPairs** | Relacionar Miraña ↔ Español | Drag & tap |
 
-**Pendientes para Etapa 2 (Semanas 9-14):**
+**Pendientes para Etapa 2 :**
 - **ImageToWord**: Imagen → seleccionar/escribir palabra
 - **ListenAndSelect**: Escuchar audio → seleccionar la traducción correcta
 
