@@ -450,6 +450,7 @@ apps/mobile/
 | Integración expo-av | Reproducción de audios nativos reales de hablantes Miraña | ⬜ Por hacer |
 | Barra de caracteres especiales | Botones para caracteres especiales sobre el teclado para ejercicios de escritura | ⬜ Por hacer |
 | Ejercicios pedagógicos iniciales | Crear 30-50 ejercicios de los 4 tipos (MultipleChoice, TranslationInput, FillBlank, MatchPairs) con palabras Miraña reales (No tienen orden pedagógico riguroso — son funcionales, no curriculares) | ⬜ Por hacer |
+|Logo, tipografia, estilos, paleta de colores predeterminados | Diseño inicial | ⬜ Por hacer |
 
 **Entregable:** APK con 30-50 palabras Miraña con audio nativo, 4 tipos de ejercicio funcionales y ejercicios iniciales.
 
@@ -462,6 +463,7 @@ apps/mobile/
 | Detección de conectividad | NetInfo para modo online/offline | ⬜ Por hacer |
 | Perfil con estadísticas reales | XP acumulado, racha, lecciones completadas | ⬜ Por hacer |
 | Sistema Árbol de Conocimiento | Progresión visual: Semilla → Brote → Tallo → Rama → Árbol de Conocimiento. Cada nivel desbloquea recompensa visual y badge | ⬜ Por hacer |
+| 7 recursos de diseño y 4 animaciones de trasncición | Diseño complementario | ⬜ Por hacer |
 
 **Entregable:** App completamente funcional sin internet después de descarga inicial.
 
